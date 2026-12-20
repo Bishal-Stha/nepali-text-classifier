@@ -1,0 +1,1 @@
+"""Nepali text classifier package."""
