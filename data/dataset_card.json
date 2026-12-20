@@ -1,0 +1,72 @@
+{
+  "dataset_name": "nepali-sentiment-prototype",
+  "version": "1.0.0",
+  "language": "Nepali (ne) with code-mixed/Roman Nepali subset",
+  "task": "3-class sentiment classification",
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "provenance": "Self-authored educational/prototype corpus created specifically for this project. Contains no scraped personal data, copyrighted news articles, or private user reviews.",
+  "num_samples": 288,
+  "class_distribution": {
+    "negative": 96,
+    "neutral": 96,
+    "positive": 96
+  },
+  "challenge_tag_distribution": {
+    "code_mixed_roman": 36,
+    "negation": 30,
+    "sarcasm_mixed": 30,
+    "short_text": 24,
+    "spelling_variant": 18,
+    "standard": 150
+  },
+  "domain_distribution": {
+    "banking": 15,
+    "civic": 17,
+    "economy": 14,
+    "education": 16,
+    "entertainment": 17,
+    "family": 8,
+    "food": 20,
+    "general": 20,
+    "health": 15,
+    "service": 23,
+    "shopping": 23,
+    "sports": 13,
+    "tech": 26,
+    "transit": 14,
+    "travel": 17,
+    "weather": 13,
+    "work": 17
+  },
+  "script_distribution": {
+    "devanagari": 252,
+    "mixed": 7,
+    "roman": 29
+  },
+  "roman_and_mixed_fraction": 0.125,
+  "roman_only_fraction": 0.1007,
+  "text_stats": {
+    "char_len_min": 5,
+    "char_len_max": 64,
+    "char_len_mean": 44.76,
+    "word_len_min": 1,
+    "word_len_max": 12,
+    "word_len_mean": 7.47
+  },
+  "script_policy": {
+    "devanagari": "Primary target script (evaluated as core Nepali text).",
+    "mixed": "Devanagari sentences containing English/Roman loanwords or phrases; kept in dataset and flagged at inference.",
+    "roman": "Romanized Nepali sentences written in Latin script; kept (~10-12%) to test cross-script robustness and flagged at inference.",
+    "other": "Empty, punctuation-only, or emoji-only inputs; handled gracefully by the API without crashing."
+  },
+  "known_limitations": [
+    "Compact size (288 examples): results are useful for prototyping, error analysis, and demonstrating an end-to-end Nepali NLP pipeline, not as a production benchmark.",
+    "Self-authored sentences are cleaner than noisy social media text, even with included spelling variants, negation, sarcasm, and code-mixing.",
+    "Regional dialects (e.g., eastern/western colloquial Nepali) and long multi-paragraph documents are under-represented.",
+    "Classical TF-IDF models cannot generalize well to unseen Romanized spellings or subtle sarcasm without much larger labeled corpora or pretrained multilingual transformers."
+  ]
+}
