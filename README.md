@@ -26,9 +26,13 @@ A lightweight Nepali (Devanagari) 3-class sentiment classifier (`positive`, `neg
   - `word_char_logreg` (word 1–2 + `char_wb` 3–5 n-grams + balanced Logistic Regression)
   - `word_char_linear_svc` (word 1–2 + `char_wb` 3–5 n-grams + calibrated `LinearSVC`)
 
+## Optional GPU Fine-Tuning (`src/finetune_hf.py`)
+
+A ready-to-run Hugging Face fine-tuning script (defaults tuned for RTX 2050 4 GB VRAM: `batch_size=8`, `grad_accum=2`, `--fp16`, `xlm-roberta-base`) is included for machines with CUDA and extra disk space. It was **not** run in this environment because `/` only has ~3.3 GB free; all published metrics below come from the two local classical pipelines.
+
 ## Status
 
-Baselines and comparison models are trained and saved locally (`artifacts/best_model.joblib`, gitignored). Full evaluation, confusion matrices, and optional HF fine-tuning script are next.
+Evaluation scripts, confusion matrices, and optional HF fine-tuning script are complete. Error analysis and FastAPI demo are next.
 
 ## Planned Layout
 

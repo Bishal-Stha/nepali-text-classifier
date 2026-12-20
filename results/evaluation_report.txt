@@ -1,0 +1,52 @@
+Nepali Sentiment Classifier — Evaluation Report
+====================================================
+Dataset: 288 samples | train=201, val=43, test=44
+Labels: ['negative', 'neutral', 'positive']
+
+Model: dummy_majority
+  Val macro-F1      : 0.1724
+  Test macro-F1     : 0.1609 (weighted: 0.1536)
+  5-fold OOF mF1    : 0.2377 (weighted: 0.2377)
+  OOF Devanagari mF1: 0.2503 (n=252)
+  OOF Roman/Mix mF1 : 0.1395 (n=36)
+  Latency (1-sample): mean=0.022 ms, p95=0.028 ms
+  Test per-class F1 :
+    negative P=0.318 R=1.000 F1=0.483 (n=14)
+    neutral  P=0.000 R=0.000 F1=0.000 (n=15)
+    positive P=0.000 R=0.000 F1=0.000 (n=15)
+
+Model: word_tfidf_logreg
+  Val macro-F1      : 0.5554
+  Test macro-F1     : 0.5312 (weighted: 0.5335)
+  5-fold OOF mF1    : 0.5866 (weighted: 0.5866)
+  OOF Devanagari mF1: 0.6096 (n=252)
+  OOF Roman/Mix mF1 : 0.3959 (n=36)
+  Latency (1-sample): mean=0.436 ms, p95=0.506 ms
+  Test per-class F1 :
+    negative P=0.429 R=0.429 F1=0.429 (n=14)
+    neutral  P=0.833 R=0.667 F1=0.741 (n=15)
+    positive P=0.389 R=0.467 F1=0.424 (n=15)
+
+Model: word_char_logreg
+  Val macro-F1      : 0.5497
+  Test macro-F1     : 0.6063 (weighted: 0.6076)
+  5-fold OOF mF1    : 0.6010 (weighted: 0.6010)
+  OOF Devanagari mF1: 0.6312 (n=252)
+  OOF Roman/Mix mF1 : 0.3742 (n=36)
+  Latency (1-sample): mean=0.831 ms, p95=0.905 ms
+  Test per-class F1 :
+    negative P=0.533 R=0.571 F1=0.552 (n=14)
+    neutral  P=0.812 R=0.867 F1=0.839 (n=15)
+    positive P=0.462 R=0.400 F1=0.429 (n=15)
+
+Model: word_char_linear_svc
+  Val macro-F1      : 0.5061
+  Test macro-F1     : 0.6063 (weighted: 0.6076)
+  5-fold OOF mF1    : 0.5995 (weighted: 0.5995)
+  OOF Devanagari mF1: 0.6294 (n=252)
+  OOF Roman/Mix mF1 : 0.3742 (n=36)
+  Latency (1-sample): mean=2.490 ms, p95=4.294 ms
+  Test per-class F1 :
+    negative P=0.533 R=0.571 F1=0.552 (n=14)
+    neutral  P=0.812 R=0.867 F1=0.839 (n=15)
+    positive P=0.462 R=0.400 F1=0.429 (n=15)
