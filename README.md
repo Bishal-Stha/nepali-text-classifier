@@ -16,9 +16,19 @@ A lightweight Nepali (Devanagari) 3-class sentiment classifier (`positive`, `neg
 - Treats Nepali danda (`।`, `॥`) and punctuation as token separators so adjacent words do not fragment.
 - Detects script (`devanagari`, `roman`, `mixed`, `other`) explicitly at both dataset audit time and API inference time.
 
+## Splits & Models
+
+- Fixed-seed stratified 70 / 15 / 15 split saved in `data/split_indices.json` (`train=201`, `val=43`, `test=44`).
+- `src/baseline.py` uses `token_pattern=r"\S+"` instead of scikit-learn's default regex so Devanagari vowel signs (matras) never split words apart.
+- Models compared on identical splits and 5-fold stratified CV:
+  - `dummy_majority` (most-frequent reference)
+  - `word_tfidf_logreg` (word 1–2 n-grams + balanced Logistic Regression)
+  - `word_char_logreg` (word 1–2 + `char_wb` 3–5 n-grams + balanced Logistic Regression)
+  - `word_char_linear_svc` (word 1–2 + `char_wb` 3–5 n-grams + calibrated `LinearSVC`)
+
 ## Status
 
-Dataset and Unicode cleaner are ready. Stratified splits and baseline models are next.
+Baselines and comparison models are trained and saved locally (`artifacts/best_model.joblib`, gitignored). Full evaluation, confusion matrices, and optional HF fine-tuning script are next.
 
 ## Planned Layout
 
