@@ -1,0 +1,2007 @@
+{
+  "model": "word_char_logreg",
+  "error_source": "5-fold stratified OOF cross-validation errors",
+  "oof_total_samples": 288,
+  "oof_error_count": 115,
+  "oof_error_rate": 0.3993,
+  "held_out_test_samples": 44,
+  "held_out_test_error_count": 17,
+  "note": "Held-out test split alone has 17 errors out of 44 samples (<30), so full qualitative categorization uses all 115 OOF cross-validation errors.",
+  "primary_category_counts": {
+    "vocab_oov": 48,
+    "code_mixed_roman": 22,
+    "negation": 20,
+    "sarcasm_ambiguous": 16,
+    "spelling_variant": 5,
+    "short_text": 4
+  },
+  "multi_label_category_counts": {
+    "vocab_oov": 57,
+    "negation": 23,
+    "code_mixed_roman": 22,
+    "sarcasm_ambiguous": 19,
+    "spelling_variant": 5,
+    "short_text": 5
+  },
+  "top_confusion_pairs": {
+    "negative -> positive": 38,
+    "positive -> negative": 26,
+    "positive -> neutral": 16,
+    "neutral -> negative": 13,
+    "neutral -> positive": 13,
+    "negative -> neutral": 9
+  },
+  "errors": [
+    {
+      "id": "pos_001",
+      "text": "आजको मौसम एकदमै रमाइलो छ, घुम्न जान मन लाग्यो।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.4625,
+        "neutral": 0.1605,
+        "positive": 0.3771
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "pos_003",
+      "text": "नेपाली क्रिकेट टोलीले आज शानदार जित हासिल गर्‍यो।",
+      "true_label": "positive",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.1924,
+        "neutral": 0.5709,
+        "positive": 0.2368
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "pos_004",
+      "text": "बैंकको मोबाइल एप चलाउन निकै सजिलो र छिटो छ।",
+      "true_label": "positive",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.3737,
+        "neutral": 0.4201,
+        "positive": 0.2062
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "pos_007",
+      "text": "नयाँ सडक बनेपछि यात्रा गर्न धेरै सहज भएको छ।",
+      "true_label": "positive",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.1965,
+        "neutral": 0.4232,
+        "positive": 0.3803
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "pos_018",
+      "text": "हाम्रो टिमको मेहनतले अन्ततः परियोजना सफल भयो।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.4378,
+        "neutral": 0.1253,
+        "positive": 0.4368
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "pos_020",
+      "text": "इन्टरनेटको गति आजभोलि निकै सुधार भएको छ।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.4815,
+        "neutral": 0.2929,
+        "positive": 0.2256
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "pos_021",
+      "text": "सरकारी कार्यालयमा लाइन नबसी काम सकिँदा अचम्मै खुसी लाग्यो।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.4967,
+        "neutral": 0.1231,
+        "positive": 0.3802
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "pos_022",
+      "text": "गीतको संगीत र स्वर दुवै हृदयस्पर्शी छन्।",
+      "true_label": "positive",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.1952,
+        "neutral": 0.4758,
+        "positive": 0.329
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "pos_025",
+      "text": "यो मोबाइलको ब्याट्री दुई दिन मजाले टिक्छ।",
+      "true_label": "positive",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.1981,
+        "neutral": 0.5943,
+        "positive": 0.2076
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "pos_028",
+      "text": "नयाँ नीतिबाट साना व्यवसायीलाई राहत मिल्ने आशा छ।",
+      "true_label": "positive",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.3171,
+        "neutral": 0.4692,
+        "positive": 0.2137
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "pos_030",
+      "text": "अनलाइन फारम भर्ने सुविधा आएपछि झन्झट हटेको छ।",
+      "true_label": "positive",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.288,
+        "neutral": 0.375,
+        "positive": 0.337
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "pos_034",
+      "text": "नेपाली हस्तकलाको माग विदेशमा पनि बढिरहेको छ।",
+      "true_label": "positive",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.3312,
+        "neutral": 0.3469,
+        "positive": 0.3219
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "pos_035",
+      "text": "पार्क सफा र हरियाली भएपछि बिहान हिँड्न रमाइलो हुन्छ।",
+      "true_label": "positive",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.2031,
+        "neutral": 0.4415,
+        "positive": 0.3554
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "pos_039",
+      "text": "छात्रवृत्ति पाएर बहिनीको उच्च शिक्षा सपना पूरा भयो।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.5224,
+        "neutral": 0.0744,
+        "positive": 0.4032
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "pos_043",
+      "text": "सॉफ्टवेयर अपडेटपछि एप क्र्यास हुने समस्या पूर्ण हटेको छ।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.3467,
+        "neutral": 0.3175,
+        "positive": 0.3357
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "pos_044",
+      "text": "ट्राफिक प्रहरीको व्यवस्थापनले जाम धेरै घटेको छ।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.4978,
+        "neutral": 0.2142,
+        "positive": 0.2881
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "pos_047",
+      "text": "पानी परेपछि बालीनाली हराभरा भयो, किसान दङ्ग छन्।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.5544,
+        "neutral": 0.1228,
+        "positive": 0.3228
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "pos_050",
+      "text": "कम्पनीले कामको मूल्यांकन गरेर तलब वृद्धि गरिदियो।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.4766,
+        "neutral": 0.2087,
+        "positive": 0.3147
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "pos_051",
+      "text": "कुनै गुनासो छैन, सबै व्यवस्था एकदम ठिक छ।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.3966,
+        "neutral": 0.2499,
+        "positive": 0.3536
+      },
+      "script": "devanagari",
+      "challenge_tag": "negation",
+      "primary_category": "negation",
+      "all_categories": [
+        "negation"
+      ]
+    },
+    {
+      "id": "pos_052",
+      "text": "लामो यात्रा भए पनि पटक्कै थकान लागेन।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.6535,
+        "neutral": 0.0791,
+        "positive": 0.2674
+      },
+      "script": "devanagari",
+      "challenge_tag": "negation",
+      "primary_category": "negation",
+      "all_categories": [
+        "negation",
+        "sarcasm_ambiguous"
+      ]
+    },
+    {
+      "id": "pos_053",
+      "text": "अहिलेसम्म यस्तो सस्तो र टिकाउ सामान अन्त कतै देखेको थिइनँ।",
+      "true_label": "positive",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.3337,
+        "neutral": 0.4746,
+        "positive": 0.1918
+      },
+      "script": "devanagari",
+      "challenge_tag": "negation",
+      "primary_category": "negation",
+      "all_categories": [
+        "negation"
+      ]
+    },
+    {
+      "id": "pos_055",
+      "text": "भीडभाड नभएकाले काम एकैछिनमा सकियो।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.5128,
+        "neutral": 0.1201,
+        "positive": 0.3671
+      },
+      "script": "devanagari",
+      "challenge_tag": "negation",
+      "primary_category": "negation",
+      "all_categories": [
+        "negation",
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "pos_056",
+      "text": "आज बिजुली एकपटक पनि गएन, काम गर्न सहज भयो।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.5479,
+        "neutral": 0.1417,
+        "positive": 0.3105
+      },
+      "script": "devanagari",
+      "challenge_tag": "negation",
+      "primary_category": "negation",
+      "all_categories": [
+        "negation"
+      ]
+    },
+    {
+      "id": "pos_057",
+      "text": "पहिले जस्तो ढिलासुस्ती अब यो कार्यालयमा छैन।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.4835,
+        "neutral": 0.2983,
+        "positive": 0.2182
+      },
+      "script": "devanagari",
+      "challenge_tag": "negation",
+      "primary_category": "negation",
+      "all_categories": [
+        "negation"
+      ]
+    },
+    {
+      "id": "pos_059",
+      "text": "नेपालले आजको खेलमा कुनै मौका खेर फालेन।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.5684,
+        "neutral": 0.3043,
+        "positive": 0.1273
+      },
+      "script": "devanagari",
+      "challenge_tag": "negation",
+      "primary_category": "negation",
+      "all_categories": [
+        "negation"
+      ]
+    },
+    {
+      "id": "pos_062",
+      "text": "भाडा अलि महँगो भए पनि होटलको सुविधा र दृश्य उत्कृष्ट छ।",
+      "true_label": "positive",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.3368,
+        "neutral": 0.3413,
+        "positive": 0.3219
+      },
+      "script": "devanagari",
+      "challenge_tag": "sarcasm_mixed",
+      "primary_category": "sarcasm_ambiguous",
+      "all_categories": [
+        "sarcasm_ambiguous"
+      ]
+    },
+    {
+      "id": "pos_063",
+      "text": "बाटो कच्ची नै थियो, तर गाउँलेहरूको मायाले सबै बिर्सियौँ।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.5275,
+        "neutral": 0.0711,
+        "positive": 0.4013
+      },
+      "script": "devanagari",
+      "challenge_tag": "sarcasm_mixed",
+      "primary_category": "sarcasm_ambiguous",
+      "all_categories": [
+        "sarcasm_ambiguous"
+      ]
+    },
+    {
+      "id": "pos_065",
+      "text": "रङ्ग सोचेजस्तो चम्किलो छैन, तैपनि कपडाको गुणस्तर गज्जब छ।",
+      "true_label": "positive",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.1794,
+        "neutral": 0.5233,
+        "positive": 0.2973
+      },
+      "script": "devanagari",
+      "challenge_tag": "sarcasm_mixed",
+      "primary_category": "negation",
+      "all_categories": [
+        "negation",
+        "sarcasm_ambiguous",
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "pos_066",
+      "text": "पहिलो हाफ कमजोर खेले पनि टोलीले अन्त्यमा शानदार पुनरागमन गर्‍यो।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.6116,
+        "neutral": 0.1889,
+        "positive": 0.1995
+      },
+      "script": "devanagari",
+      "challenge_tag": "sarcasm_mixed",
+      "primary_category": "sarcasm_ambiguous",
+      "all_categories": [
+        "sarcasm_ambiguous"
+      ]
+    },
+    {
+      "id": "pos_068",
+      "text": "डिजाइन साधारण छ, तर चलाउन असाध्यै छिटो र भरपर्दो छ।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.4156,
+        "neutral": 0.3922,
+        "positive": 0.1922
+      },
+      "script": "devanagari",
+      "challenge_tag": "sarcasm_mixed",
+      "primary_category": "sarcasm_ambiguous",
+      "all_categories": [
+        "sarcasm_ambiguous"
+      ]
+    },
+    {
+      "id": "pos_069",
+      "text": "कामको चाप धेरै छ, तर सहकर्मीको साथले दिन हल्का बन्छ।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.3916,
+        "neutral": 0.35,
+        "positive": 0.2584
+      },
+      "script": "devanagari",
+      "challenge_tag": "sarcasm_mixed",
+      "primary_category": "sarcasm_ambiguous",
+      "all_categories": [
+        "sarcasm_ambiguous"
+      ]
+    },
+    {
+      "id": "pos_071",
+      "text": "धेरइ रामरो सेवा पाएँ, फेरि पनी यहीँ आउँछु।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.4237,
+        "neutral": 0.2657,
+        "positive": 0.3106
+      },
+      "script": "devanagari",
+      "challenge_tag": "spelling_variant",
+      "primary_category": "spelling_variant",
+      "all_categories": [
+        "spelling_variant"
+      ]
+    },
+    {
+      "id": "pos_072",
+      "text": "खाना एकदम् मीठो थियो, मन खुशी भयो।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.6707,
+        "neutral": 0.0418,
+        "positive": 0.2876
+      },
+      "script": "devanagari",
+      "challenge_tag": "spelling_variant",
+      "primary_category": "spelling_variant",
+      "all_categories": [
+        "spelling_variant"
+      ]
+    },
+    {
+      "id": "pos_075",
+      "text": "मोवाइल को क्यामरा को फोटो क्वालिटी गजब रैछ।",
+      "true_label": "positive",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.3306,
+        "neutral": 0.4157,
+        "positive": 0.2537
+      },
+      "script": "devanagari",
+      "challenge_tag": "spelling_variant",
+      "primary_category": "spelling_variant",
+      "all_categories": [
+        "spelling_variant"
+      ]
+    },
+    {
+      "id": "pos_077",
+      "text": "दामी!",
+      "true_label": "positive",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.3217,
+        "neutral": 0.4125,
+        "positive": 0.2658
+      },
+      "script": "devanagari",
+      "challenge_tag": "short_text",
+      "primary_category": "short_text",
+      "all_categories": [
+        "short_text",
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "pos_082",
+      "text": "सुपर छ।",
+      "true_label": "positive",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.0806,
+        "neutral": 0.6968,
+        "positive": 0.2227
+      },
+      "script": "devanagari",
+      "challenge_tag": "short_text",
+      "primary_category": "short_text",
+      "all_categories": [
+        "short_text"
+      ]
+    },
+    {
+      "id": "pos_086",
+      "text": "delivery time ma aayo ani quality pani ramro cha",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.4623,
+        "neutral": 0.3116,
+        "positive": 0.2261
+      },
+      "script": "roman",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman"
+      ]
+    },
+    {
+      "id": "pos_090",
+      "text": "Bank ko mobile app use garna dherai sajilo cha.",
+      "true_label": "positive",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.2624,
+        "neutral": 0.4216,
+        "positive": 0.316
+      },
+      "script": "roman",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman"
+      ]
+    },
+    {
+      "id": "pos_091",
+      "text": "Pokhara trip ekdam ramailo bhayo, views awesome thiyo.",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.6377,
+        "neutral": 0.0861,
+        "positive": 0.2761
+      },
+      "script": "roman",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman"
+      ]
+    },
+    {
+      "id": "pos_092",
+      "text": "Customer service team ले मेरो issue छिट्टै solve गरिदिनुभयो।",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.5343,
+        "neutral": 0.2048,
+        "positive": 0.2609
+      },
+      "script": "mixed",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman"
+      ]
+    },
+    {
+      "id": "pos_095",
+      "text": "Office ko environment positive cha, sabai helpful chan.",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.5384,
+        "neutral": 0.254,
+        "positive": 0.2076
+      },
+      "script": "roman",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman"
+      ]
+    },
+    {
+      "id": "pos_096",
+      "text": "Movie ko story ra acting dubai top class thiyo!",
+      "true_label": "positive",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.4244,
+        "neutral": 0.1715,
+        "positive": 0.4041
+      },
+      "script": "roman",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman"
+      ]
+    },
+    {
+      "id": "neg_001",
+      "text": "आजको बस यात्रा एकदमै असहज र झन्झटिलो रह्यो।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.3126,
+        "neutral": 0.1586,
+        "positive": 0.5288
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_002",
+      "text": "रेस्टुरेन्टको खाना चिसो र अत्यन्तै नुनिलो थियो।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.2818,
+        "neutral": 0.1638,
+        "positive": 0.5544
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_003",
+      "text": "सरकारी कार्यालयमा सानो कामको लागि दिनभरि कुराइयो।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.2471,
+        "neutral": 0.2146,
+        "positive": 0.5383
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_004",
+      "text": "इन्टरनेट पटक पटक काटिएर मेरो अनलाइन बैठक बिग्रियो।",
+      "true_label": "negative",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.35,
+        "neutral": 0.4583,
+        "positive": 0.1918
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_005",
+      "text": "महँगी यति बढ्यो कि साधारण मान्छेलाई बाँच्नै गाह्रो भयो।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.3977,
+        "neutral": 0.1058,
+        "positive": 0.4965
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_011",
+      "text": "मोबाइल किनेको एक हप्तामै स्क्रिनमा धर्सा आयो।",
+      "true_label": "negative",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.2851,
+        "neutral": 0.3789,
+        "positive": 0.336
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_015",
+      "text": "वर्षातमा ढल निकास नभएर सडकभरि पानी जम्यो।",
+      "true_label": "negative",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.3256,
+        "neutral": 0.3456,
+        "positive": 0.3288
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_017",
+      "text": "कलेजको प्रयोगशालामा आवश्यक उपकरणहरू सबै बिग्रिएका छन्।",
+      "true_label": "negative",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.3222,
+        "neutral": 0.4338,
+        "positive": 0.244
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_019",
+      "text": "सडकका खाल्डाखुल्डीले दिनहुँ दुर्घटना बढिरहेको छ।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.1695,
+        "neutral": 0.3059,
+        "positive": 0.5246
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_023",
+      "text": "आजको कार्यक्रम एकदमै अव्यवस्थित र समयको बर्बादी भयो।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.1684,
+        "neutral": 0.1263,
+        "positive": 0.7053
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_024",
+      "text": "फोहोर नउठेको हप्तौँ भयो, टोलभरि गन्ध फैलिएको छ।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.2452,
+        "neutral": 0.2941,
+        "positive": 0.4607
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_026",
+      "text": "नयाँ अपडेटपछि मेरो फोन असाध्यै तात्ने र ह्याङ हुने भयो।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.1626,
+        "neutral": 0.1509,
+        "positive": 0.6865
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_027",
+      "text": "तरकारीमा विषादी धेरै भएर खानै डर लाग्न थाल्यो।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.3636,
+        "neutral": 0.187,
+        "positive": 0.4494
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_028",
+      "text": "शिक्षक समयमै कक्षामा नआउँदा पढाइ अलपत्र परेको छ।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.3464,
+        "neutral": 0.2994,
+        "positive": 0.3542
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_030",
+      "text": "हावाहुरीले बिजुलीको पोल ढाल्दा गाउँ अन्धकार भयो।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.407,
+        "neutral": 0.1193,
+        "positive": 0.4737
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_032",
+      "text": "भ्रष्टाचार र ढिलासुस्तीले देशको विकास रोकिएको छ।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.1563,
+        "neutral": 0.2997,
+        "positive": 0.544
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_033",
+      "text": "मेरो गुनासो दर्ता गरेको महिना दिन भयो, अझै सुनुवाइ भएन।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.3269,
+        "neutral": 0.2854,
+        "positive": 0.3876
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "negation",
+      "all_categories": [
+        "negation"
+      ]
+    },
+    {
+      "id": "neg_037",
+      "text": "ट्याक्सी चालकले मिटरमा जान नमानी बढी भाडा माग्यो।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.239,
+        "neutral": 0.2798,
+        "positive": 0.4812
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_042",
+      "text": "किताबको भाषा भद्रगोल र बुझ्नै नसकिने खालको छ।",
+      "true_label": "negative",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.2167,
+        "neutral": 0.4262,
+        "positive": 0.3572
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_044",
+      "text": "पानीको धारो सुकेपछि खानेपानीको हाहाकार भएको छ।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.1487,
+        "neutral": 0.3063,
+        "positive": 0.545
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_045",
+      "text": "कार्यालयमा कामको बोझले मानसिक तनाव बढ्दै गएको छ।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.1873,
+        "neutral": 0.3566,
+        "positive": 0.456
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_047",
+      "text": "फिल्मको कथा कमजोर र गीतहरू पटक्कै सुहाएनन्।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.2218,
+        "neutral": 0.1834,
+        "positive": 0.5948
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_053",
+      "text": "अस्पतालको व्यवस्थामा कुनै सुधार भएको छैन।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.2905,
+        "neutral": 0.2352,
+        "positive": 0.4744
+      },
+      "script": "devanagari",
+      "challenge_tag": "negation",
+      "primary_category": "negation",
+      "all_categories": [
+        "negation"
+      ]
+    },
+    {
+      "id": "neg_054",
+      "text": "नयाँ नियमले आम जनतालाई केही फाइदा पुगेन।",
+      "true_label": "negative",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.2211,
+        "neutral": 0.3951,
+        "positive": 0.3838
+      },
+      "script": "devanagari",
+      "challenge_tag": "negation",
+      "primary_category": "negation",
+      "all_categories": [
+        "negation",
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_055",
+      "text": "फिल्म खासै रमाइलो लागेन, निद्रा मात्र लाग्यो।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.348,
+        "neutral": 0.1535,
+        "positive": 0.4984
+      },
+      "script": "devanagari",
+      "challenge_tag": "negation",
+      "primary_category": "negation",
+      "all_categories": [
+        "negation"
+      ]
+    },
+    {
+      "id": "neg_057",
+      "text": "किनेको सामान विज्ञापनमा देखाएजस्तो टिकाउ रहेनछ।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.3384,
+        "neutral": 0.1804,
+        "positive": 0.4812
+      },
+      "script": "devanagari",
+      "challenge_tag": "negation",
+      "primary_category": "negation",
+      "all_categories": [
+        "negation"
+      ]
+    },
+    {
+      "id": "neg_058",
+      "text": "बैंकको एप आजभोलि पहिले जस्तो सजिलो छैन।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.1916,
+        "neutral": 0.2478,
+        "positive": 0.5607
+      },
+      "script": "devanagari",
+      "challenge_tag": "negation",
+      "primary_category": "negation",
+      "all_categories": [
+        "negation"
+      ]
+    },
+    {
+      "id": "neg_059",
+      "text": "आजको खेलमा हाम्रो टोलीले राम्रो प्रदर्शन गर्न सकेन।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.1685,
+        "neutral": 0.1778,
+        "positive": 0.6538
+      },
+      "script": "devanagari",
+      "challenge_tag": "negation",
+      "primary_category": "negation",
+      "all_categories": [
+        "negation"
+      ]
+    },
+    {
+      "id": "neg_063",
+      "text": "खाना मिठो छ तर वेटरको व्यवहार साह्रै घटिया थियो।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.1875,
+        "neutral": 0.1615,
+        "positive": 0.651
+      },
+      "script": "devanagari",
+      "challenge_tag": "sarcasm_mixed",
+      "primary_category": "sarcasm_ambiguous",
+      "all_categories": [
+        "sarcasm_ambiguous"
+      ]
+    },
+    {
+      "id": "neg_065",
+      "text": "धेरै धन्यवाद है, समयमै बिजुली काटिदिएकोमा।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.199,
+        "neutral": 0.1488,
+        "positive": 0.6522
+      },
+      "script": "devanagari",
+      "challenge_tag": "sarcasm_mixed",
+      "primary_category": "sarcasm_ambiguous",
+      "all_categories": [
+        "sarcasm_ambiguous"
+      ]
+    },
+    {
+      "id": "neg_066",
+      "text": "क्या गज्जबको इन्टरनेट, एउटा भिडियो पनि नचल्ने।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.2796,
+        "neutral": 0.2668,
+        "positive": 0.4536
+      },
+      "script": "devanagari",
+      "challenge_tag": "sarcasm_mixed",
+      "primary_category": "sarcasm_ambiguous",
+      "all_categories": [
+        "sarcasm_ambiguous"
+      ]
+    },
+    {
+      "id": "neg_068",
+      "text": "भाषण त मीठा छन्, तर काम चाहिँ शून्य।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.3385,
+        "neutral": 0.3216,
+        "positive": 0.3399
+      },
+      "script": "devanagari",
+      "challenge_tag": "sarcasm_mixed",
+      "primary_category": "sarcasm_ambiguous",
+      "all_categories": [
+        "sarcasm_ambiguous"
+      ]
+    },
+    {
+      "id": "neg_069",
+      "text": "डिजाइन हेर्दा आधुनिक छ, तर चलाउनै नमिल्ने गरी ढिलो छ।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.2798,
+        "neutral": 0.3128,
+        "positive": 0.4074
+      },
+      "script": "devanagari",
+      "challenge_tag": "sarcasm_mixed",
+      "primary_category": "sarcasm_ambiguous",
+      "all_categories": [
+        "sarcasm_ambiguous"
+      ]
+    },
+    {
+      "id": "neg_070",
+      "text": "सुरुमा रमाइलो लागेको थियो तर अन्त्यमा पूरै निराश बनायो।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.1105,
+        "neutral": 0.0649,
+        "positive": 0.8246
+      },
+      "script": "devanagari",
+      "challenge_tag": "sarcasm_mixed",
+      "primary_category": "sarcasm_ambiguous",
+      "all_categories": [
+        "sarcasm_ambiguous"
+      ]
+    },
+    {
+      "id": "neg_073",
+      "text": "यो ऐप ले काम गर्दैन, बारम्बार क्र्यास हुन्छ।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.2742,
+        "neutral": 0.2331,
+        "positive": 0.4927
+      },
+      "script": "devanagari",
+      "challenge_tag": "spelling_variant",
+      "primary_category": "spelling_variant",
+      "all_categories": [
+        "spelling_variant"
+      ]
+    },
+    {
+      "id": "neg_080",
+      "text": "धेरै नराम्रो।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.1899,
+        "neutral": 0.102,
+        "positive": 0.7082
+      },
+      "script": "devanagari",
+      "challenge_tag": "short_text",
+      "primary_category": "short_text",
+      "all_categories": [
+        "short_text"
+      ]
+    },
+    {
+      "id": "neg_085",
+      "text": "Yo service ekdam jhur cha, paisa matra khera gayo.",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.2171,
+        "neutral": 0.179,
+        "positive": 0.6039
+      },
+      "script": "roman",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman"
+      ]
+    },
+    {
+      "id": "neg_086",
+      "text": "Internet dinbhari down thiyo, meeting sabai bigriyo.",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.3495,
+        "neutral": 0.2036,
+        "positive": 0.4468
+      },
+      "script": "roman",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman"
+      ]
+    },
+    {
+      "id": "neg_087",
+      "text": "Online order gareko saman broken aayo, refund pani chaina.",
+      "true_label": "negative",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.2253,
+        "neutral": 0.4319,
+        "positive": 0.3428
+      },
+      "script": "roman",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman",
+        "negation",
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_089",
+      "text": "खाना एकदमै cold थियो र service पनि worst लाग्यो।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.43,
+        "neutral": 0.0374,
+        "positive": 0.5326
+      },
+      "script": "mixed",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman"
+      ]
+    },
+    {
+      "id": "neg_090",
+      "text": "Bank ATM bata paisa aayena tara balance deduct bhayo.",
+      "true_label": "negative",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.3198,
+        "neutral": 0.4263,
+        "positive": 0.2539
+      },
+      "script": "roman",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman",
+        "negation",
+        "sarcasm_ambiguous"
+      ]
+    },
+    {
+      "id": "neg_091",
+      "text": "Movie ekdam boring thiyo, time waste matra.",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.1308,
+        "neutral": 0.158,
+        "positive": 0.7111
+      },
+      "script": "roman",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman"
+      ]
+    },
+    {
+      "id": "neg_092",
+      "text": "App को update पछि phone hang हुन थालेको छ।",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.152,
+        "neutral": 0.329,
+        "positive": 0.519
+      },
+      "script": "mixed",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman"
+      ]
+    },
+    {
+      "id": "neg_093",
+      "text": "Hotel room safa thiyena ani AC le kaam garena.",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.3277,
+        "neutral": 0.1923,
+        "positive": 0.48
+      },
+      "script": "roman",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman",
+        "negation",
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neg_094",
+      "text": "Doctor vetna 4 ghanta kurnuparyo, management worst cha.",
+      "true_label": "negative",
+      "pred_label": "neutral",
+      "probabilities": {
+        "negative": 0.1522,
+        "neutral": 0.5531,
+        "positive": 0.2947
+      },
+      "script": "roman",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman"
+      ]
+    },
+    {
+      "id": "neg_095",
+      "text": "Office ma salary delay bhayera staff sabai frustrate chan.",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.2762,
+        "neutral": 0.2132,
+        "positive": 0.5106
+      },
+      "script": "roman",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman"
+      ]
+    },
+    {
+      "id": "neg_096",
+      "text": "Aaja ko match ma hamro team le dherai naramro khelyo.",
+      "true_label": "negative",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.1899,
+        "neutral": 0.1417,
+        "positive": 0.6684
+      },
+      "script": "roman",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman"
+      ]
+    },
+    {
+      "id": "neu_007",
+      "text": "अस्पतालको ओपीडी सेवा शुक्रबार दिउँसो एक बजेसम्म चल्छ।",
+      "true_label": "neutral",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.4847,
+        "neutral": 0.416,
+        "positive": 0.0993
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neu_016",
+      "text": "रेस्टुरेन्टमा नेपाली र कन्टिनेन्टल दुवै खाना पाइन्छ।",
+      "true_label": "neutral",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.3749,
+        "neutral": 0.3251,
+        "positive": 0.2999
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neu_022",
+      "text": "नयाँ पासपोर्ट बनाउन अनलाइन मिति बुक गर्नुपर्ने नियम छ।",
+      "true_label": "neutral",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.236,
+        "neutral": 0.3783,
+        "positive": 0.3857
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neu_023",
+      "text": "मैले हिजो राति समाचारमा उक्त सूचना पढेको थिएँ।",
+      "true_label": "neutral",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.389,
+        "neutral": 0.3882,
+        "positive": 0.2228
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neu_035",
+      "text": "उनीहरू अर्को महिना गाउँ जाने योजनामा छन्।",
+      "true_label": "neutral",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.4635,
+        "neutral": 0.2714,
+        "positive": 0.2651
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neu_037",
+      "text": "डाक्टरले औषधि दिनमा दुई पटक खान सल्लाह दिनुभएको छ।",
+      "true_label": "neutral",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.2225,
+        "neutral": 0.3605,
+        "positive": 0.4169
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neu_039",
+      "text": "रेलवे स्टेशन बाहिर ट्याक्सी र बस दुवैको सुविधा छ।",
+      "true_label": "neutral",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.1558,
+        "neutral": 0.353,
+        "positive": 0.4912
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neu_045",
+      "text": "कार्यालयमा हाजिरी गर्न डिजिटल कार्डको प्रयोग गरिन्छ।",
+      "true_label": "neutral",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.4015,
+        "neutral": 0.3363,
+        "positive": 0.2622
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neu_048",
+      "text": "ग्राहकले सामान किनेको बिल सात दिनसम्म सुरक्षित राख्नुपर्छ।",
+      "true_label": "neutral",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.4207,
+        "neutral": 0.2994,
+        "positive": 0.2799
+      },
+      "script": "devanagari",
+      "challenge_tag": "standard",
+      "primary_category": "vocab_oov",
+      "all_categories": [
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neu_051",
+      "text": "म आज बाहिर जान सक्दिनँ, घरमै काम छ।",
+      "true_label": "neutral",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.2186,
+        "neutral": 0.387,
+        "positive": 0.3944
+      },
+      "script": "devanagari",
+      "challenge_tag": "negation",
+      "primary_category": "negation",
+      "all_categories": [
+        "negation"
+      ]
+    },
+    {
+      "id": "neu_055",
+      "text": "मेरो खातामा आज कुनै नयाँ कारोबार देखिएको छैन।",
+      "true_label": "neutral",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.3873,
+        "neutral": 0.367,
+        "positive": 0.2457
+      },
+      "script": "devanagari",
+      "challenge_tag": "negation",
+      "primary_category": "negation",
+      "all_categories": [
+        "negation"
+      ]
+    },
+    {
+      "id": "neu_057",
+      "text": "शनिबारको दिन बैंकहरू खुल्ला हुँदैनन्।",
+      "true_label": "neutral",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.475,
+        "neutral": 0.2106,
+        "positive": 0.3144
+      },
+      "script": "devanagari",
+      "challenge_tag": "negation",
+      "primary_category": "negation",
+      "all_categories": [
+        "negation",
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neu_058",
+      "text": "पुस्तकालयमा यो पुस्तकको नेपाली अनुवाद छैन।",
+      "true_label": "neutral",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.2307,
+        "neutral": 0.3562,
+        "positive": 0.4131
+      },
+      "script": "devanagari",
+      "challenge_tag": "negation",
+      "primary_category": "negation",
+      "all_categories": [
+        "negation"
+      ]
+    },
+    {
+      "id": "neu_062",
+      "text": "कहिलेकाहीँ सेवा छिटो हुन्छ, कहिलेकाहीँ अलि समय लाग्छ।",
+      "true_label": "neutral",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.3083,
+        "neutral": 0.3119,
+        "positive": 0.3798
+      },
+      "script": "devanagari",
+      "challenge_tag": "sarcasm_mixed",
+      "primary_category": "sarcasm_ambiguous",
+      "all_categories": [
+        "sarcasm_ambiguous"
+      ]
+    },
+    {
+      "id": "neu_064",
+      "text": "मोबाइलको क्यामेरा ठिकठाक छ तर ब्याट्री औसत मात्र हो।",
+      "true_label": "neutral",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.3045,
+        "neutral": 0.2954,
+        "positive": 0.4
+      },
+      "script": "devanagari",
+      "challenge_tag": "sarcasm_mixed",
+      "primary_category": "sarcasm_ambiguous",
+      "all_categories": [
+        "sarcasm_ambiguous"
+      ]
+    },
+    {
+      "id": "neu_066",
+      "text": "केही विषय रमाइला थिए, केही चाहिँ अलि जटिल लागे।",
+      "true_label": "neutral",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.4379,
+        "neutral": 0.2449,
+        "positive": 0.3172
+      },
+      "script": "devanagari",
+      "challenge_tag": "sarcasm_mixed",
+      "primary_category": "sarcasm_ambiguous",
+      "all_categories": [
+        "sarcasm_ambiguous",
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neu_069",
+      "text": "कामको गति न धेरै छिटो छ न एकदम ढिलो।",
+      "true_label": "neutral",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.3014,
+        "neutral": 0.1638,
+        "positive": 0.5349
+      },
+      "script": "devanagari",
+      "challenge_tag": "sarcasm_mixed",
+      "primary_category": "sarcasm_ambiguous",
+      "all_categories": [
+        "sarcasm_ambiguous"
+      ]
+    },
+    {
+      "id": "neu_070",
+      "text": "खेलमा दुवै टोलीले बराबर प्रदर्शन गरेर अङ्क बाँडे।",
+      "true_label": "neutral",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.2586,
+        "neutral": 0.2891,
+        "positive": 0.4523
+      },
+      "script": "devanagari",
+      "challenge_tag": "sarcasm_mixed",
+      "primary_category": "sarcasm_ambiguous",
+      "all_categories": [
+        "sarcasm_ambiguous"
+      ]
+    },
+    {
+      "id": "neu_075",
+      "text": "मोवाइल को स्क्रिन साइज छ पोइन्ट पाँच इन्च को छ।",
+      "true_label": "neutral",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.1571,
+        "neutral": 0.4194,
+        "positive": 0.4235
+      },
+      "script": "devanagari",
+      "challenge_tag": "spelling_variant",
+      "primary_category": "spelling_variant",
+      "all_categories": [
+        "spelling_variant"
+      ]
+    },
+    {
+      "id": "neu_079",
+      "text": "हुन सक्छ।",
+      "true_label": "neutral",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.4331,
+        "neutral": 0.3698,
+        "positive": 0.1971
+      },
+      "script": "devanagari",
+      "challenge_tag": "short_text",
+      "primary_category": "short_text",
+      "all_categories": [
+        "short_text"
+      ]
+    },
+    {
+      "id": "neu_081",
+      "text": "थाहा छैन।",
+      "true_label": "neutral",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.5827,
+        "neutral": 0.2845,
+        "positive": 0.1328
+      },
+      "script": "devanagari",
+      "challenge_tag": "short_text",
+      "primary_category": "negation",
+      "all_categories": [
+        "negation",
+        "short_text"
+      ]
+    },
+    {
+      "id": "neu_085",
+      "text": "Bholi bihana 10 baje meeting cha, sabai attend garnuhola.",
+      "true_label": "neutral",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.4899,
+        "neutral": 0.368,
+        "positive": 0.1421
+      },
+      "script": "roman",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman"
+      ]
+    },
+    {
+      "id": "neu_088",
+      "text": "Aaja Kathmandu ma halka pani parne chance cha.",
+      "true_label": "neutral",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.3404,
+        "neutral": 0.2975,
+        "positive": 0.3621
+      },
+      "script": "roman",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman"
+      ]
+    },
+    {
+      "id": "neu_092",
+      "text": "Exam ko result next week aaune notice cha.",
+      "true_label": "neutral",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.1301,
+        "neutral": 0.3436,
+        "positive": 0.5264
+      },
+      "script": "roman",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman",
+        "vocab_oov"
+      ]
+    },
+    {
+      "id": "neu_093",
+      "text": "Doctor le दिनमा 2 time medicine khana भन्नुभयो।",
+      "true_label": "neutral",
+      "pred_label": "positive",
+      "probabilities": {
+        "negative": 0.3596,
+        "neutral": 0.1916,
+        "positive": 0.4489
+      },
+      "script": "mixed",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman"
+      ]
+    },
+    {
+      "id": "neu_094",
+      "text": "Movie ko runtime lagbhag 2 ghanta 15 minute cha.",
+      "true_label": "neutral",
+      "pred_label": "negative",
+      "probabilities": {
+        "negative": 0.3956,
+        "neutral": 0.3083,
+        "positive": 0.2961
+      },
+      "script": "roman",
+      "challenge_tag": "code_mixed_roman",
+      "primary_category": "code_mixed_roman",
+      "all_categories": [
+        "code_mixed_roman"
+      ]
+    }
+  ]
+}

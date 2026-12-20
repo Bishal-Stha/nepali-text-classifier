@@ -30,9 +30,14 @@ A lightweight Nepali (Devanagari) 3-class sentiment classifier (`positive`, `neg
 
 A ready-to-run Hugging Face fine-tuning script (defaults tuned for RTX 2050 4 GB VRAM: `batch_size=8`, `grad_accum=2`, `--fp16`, `xlm-roberta-base`) is included for machines with CUDA and extra disk space. It was **not** run in this environment because `/` only has ~3.3 GB free; all published metrics below come from the two local classical pipelines.
 
+## Error Analysis & API Demo
+
+- `src/error_analysis.py` audits all **115 / 288 OOF cross-validation errors** (since held-out test has only 17 / 44 errors, below 30) and writes `results/error_analysis.json` and `results/error_analysis.txt`.
+- `app/main.py` serves `GET /health` and `POST /predict`, returning label, class probabilities, detected script, warnings for Roman/code-mixed/empty/emoji-only text, and single-request latency in milliseconds.
+
 ## Status
 
-Evaluation scripts, confusion matrices, and optional HF fine-tuning script are complete. Error analysis and FastAPI demo are next.
+Error analysis and FastAPI demo are ready. Running pytest suite, CI workflow, and final README update next.
 
 ## Planned Layout
 

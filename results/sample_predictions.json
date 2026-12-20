@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pos_002",
+    "text": "यो रेस्टुरेन्टको मःम र अचार साँच्चै मिठो रहेछ।",
+    "true_label": "positive",
+    "pred_label": "positive",
+    "confidence": 0.4407,
+    "probabilities": {
+      "negative": 0.3982,
+      "neutral": 0.1612,
+      "positive": 0.4407
+    },
+    "script": "devanagari",
+    "challenge_tag": "standard",
+    "correct": true
+  },
+  {
+    "id": "neg_006",
+    "text": "होटलको कोठामा सरसफाइ थिएन र दुर्गन्ध आइरहेको थियो।",
+    "true_label": "negative",
+    "pred_label": "negative",
+    "confidence": 0.4799,
+    "probabilities": {
+      "negative": 0.4799,
+      "neutral": 0.1364,
+      "positive": 0.3837
+    },
+    "script": "devanagari",
+    "challenge_tag": "standard",
+    "correct": true
+  },
+  {
+    "id": "neu_001",
+    "text": "आज दिउँसो काठमाडौँमा हल्का वर्षा हुने सम्भावना छ।",
+    "true_label": "neutral",
+    "pred_label": "neutral",
+    "confidence": 0.8829,
+    "probabilities": {
+      "negative": 0.0496,
+      "neutral": 0.8829,
+      "positive": 0.0674
+    },
+    "script": "devanagari",
+    "challenge_tag": "standard",
+    "correct": true
+  },
+  {
+    "id": "pos_087",
+    "text": "Aaja ko match ma Nepal le dami khelyo, proud moment!",
+    "true_label": "positive",
+    "pred_label": "positive",
+    "confidence": 0.5257,
+    "probabilities": {
+      "negative": 0.2625,
+      "neutral": 0.2118,
+      "positive": 0.5257
+    },
+    "script": "roman",
+    "challenge_tag": "code_mixed_roman",
+    "correct": true
+  },
+  {
+    "id": "pos_051",
+    "text": "कुनै गुनासो छैन, सबै व्यवस्था एकदम ठिक छ।",
+    "true_label": "positive",
+    "pred_label": "negative",
+    "confidence": 0.3966,
+    "probabilities": {
+      "negative": 0.3966,
+      "neutral": 0.2499,
+      "positive": 0.3536
+    },
+    "script": "devanagari",
+    "challenge_tag": "negation",
+    "correct": false
+  }
+]

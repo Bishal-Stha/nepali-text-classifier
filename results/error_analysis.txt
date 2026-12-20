@@ -1,0 +1,138 @@
+Error Analysis — word_char_logreg
+====================================================
+Source: 5-fold stratified OOF cross-validation errors
+OOF errors: 115 / 288 (39.9%)
+Held-out test errors: 17 / 44
+
+Primary category counts:
+  vocab_oov           : 48
+  code_mixed_roman    : 22
+  negation            : 20
+  sarcasm_ambiguous   : 16
+  spelling_variant    : 5
+  short_text          : 4
+
+Confusion pairs (true -> predicted):
+  negative -> positive    : 38
+  positive -> negative    : 26
+  positive -> neutral     : 16
+  neutral -> negative     : 13
+  neutral -> positive     : 13
+  negative -> neutral     : 9
+
+All OOF misclassified examples:
+  [pos_001] (vocab_oov | devanagari) true=positive pred=negative :: आजको मौसम एकदमै रमाइलो छ, घुम्न जान मन लाग्यो।
+  [pos_003] (vocab_oov | devanagari) true=positive pred=neutral :: नेपाली क्रिकेट टोलीले आज शानदार जित हासिल गर्‍यो।
+  [pos_004] (vocab_oov | devanagari) true=positive pred=neutral :: बैंकको मोबाइल एप चलाउन निकै सजिलो र छिटो छ।
+  [pos_007] (vocab_oov | devanagari) true=positive pred=neutral :: नयाँ सडक बनेपछि यात्रा गर्न धेरै सहज भएको छ।
+  [pos_018] (vocab_oov | devanagari) true=positive pred=negative :: हाम्रो टिमको मेहनतले अन्ततः परियोजना सफल भयो।
+  [pos_020] (vocab_oov | devanagari) true=positive pred=negative :: इन्टरनेटको गति आजभोलि निकै सुधार भएको छ।
+  [pos_021] (vocab_oov | devanagari) true=positive pred=negative :: सरकारी कार्यालयमा लाइन नबसी काम सकिँदा अचम्मै खुसी लाग्यो।
+  [pos_022] (vocab_oov | devanagari) true=positive pred=neutral :: गीतको संगीत र स्वर दुवै हृदयस्पर्शी छन्।
+  [pos_025] (vocab_oov | devanagari) true=positive pred=neutral :: यो मोबाइलको ब्याट्री दुई दिन मजाले टिक्छ।
+  [pos_028] (vocab_oov | devanagari) true=positive pred=neutral :: नयाँ नीतिबाट साना व्यवसायीलाई राहत मिल्ने आशा छ।
+  [pos_030] (vocab_oov | devanagari) true=positive pred=neutral :: अनलाइन फारम भर्ने सुविधा आएपछि झन्झट हटेको छ।
+  [pos_034] (vocab_oov | devanagari) true=positive pred=neutral :: नेपाली हस्तकलाको माग विदेशमा पनि बढिरहेको छ।
+  [pos_035] (vocab_oov | devanagari) true=positive pred=neutral :: पार्क सफा र हरियाली भएपछि बिहान हिँड्न रमाइलो हुन्छ।
+  [pos_039] (vocab_oov | devanagari) true=positive pred=negative :: छात्रवृत्ति पाएर बहिनीको उच्च शिक्षा सपना पूरा भयो।
+  [pos_043] (vocab_oov | devanagari) true=positive pred=negative :: सॉफ्टवेयर अपडेटपछि एप क्र्यास हुने समस्या पूर्ण हटेको छ।
+  [pos_044] (vocab_oov | devanagari) true=positive pred=negative :: ट्राफिक प्रहरीको व्यवस्थापनले जाम धेरै घटेको छ।
+  [pos_047] (vocab_oov | devanagari) true=positive pred=negative :: पानी परेपछि बालीनाली हराभरा भयो, किसान दङ्ग छन्।
+  [pos_050] (vocab_oov | devanagari) true=positive pred=negative :: कम्पनीले कामको मूल्यांकन गरेर तलब वृद्धि गरिदियो।
+  [pos_051] (negation | devanagari) true=positive pred=negative :: कुनै गुनासो छैन, सबै व्यवस्था एकदम ठिक छ।
+  [pos_052] (negation | devanagari) true=positive pred=negative :: लामो यात्रा भए पनि पटक्कै थकान लागेन।
+  [pos_053] (negation | devanagari) true=positive pred=neutral :: अहिलेसम्म यस्तो सस्तो र टिकाउ सामान अन्त कतै देखेको थिइनँ।
+  [pos_055] (negation | devanagari) true=positive pred=negative :: भीडभाड नभएकाले काम एकैछिनमा सकियो।
+  [pos_056] (negation | devanagari) true=positive pred=negative :: आज बिजुली एकपटक पनि गएन, काम गर्न सहज भयो।
+  [pos_057] (negation | devanagari) true=positive pred=negative :: पहिले जस्तो ढिलासुस्ती अब यो कार्यालयमा छैन।
+  [pos_059] (negation | devanagari) true=positive pred=negative :: नेपालले आजको खेलमा कुनै मौका खेर फालेन।
+  [pos_062] (sarcasm_ambiguous | devanagari) true=positive pred=neutral :: भाडा अलि महँगो भए पनि होटलको सुविधा र दृश्य उत्कृष्ट छ।
+  [pos_063] (sarcasm_ambiguous | devanagari) true=positive pred=negative :: बाटो कच्ची नै थियो, तर गाउँलेहरूको मायाले सबै बिर्सियौँ।
+  [pos_065] (negation | devanagari) true=positive pred=neutral :: रङ्ग सोचेजस्तो चम्किलो छैन, तैपनि कपडाको गुणस्तर गज्जब छ।
+  [pos_066] (sarcasm_ambiguous | devanagari) true=positive pred=negative :: पहिलो हाफ कमजोर खेले पनि टोलीले अन्त्यमा शानदार पुनरागमन गर्‍यो।
+  [pos_068] (sarcasm_ambiguous | devanagari) true=positive pred=negative :: डिजाइन साधारण छ, तर चलाउन असाध्यै छिटो र भरपर्दो छ।
+  [pos_069] (sarcasm_ambiguous | devanagari) true=positive pred=negative :: कामको चाप धेरै छ, तर सहकर्मीको साथले दिन हल्का बन्छ।
+  [pos_071] (spelling_variant | devanagari) true=positive pred=negative :: धेरइ रामरो सेवा पाएँ, फेरि पनी यहीँ आउँछु।
+  [pos_072] (spelling_variant | devanagari) true=positive pred=negative :: खाना एकदम् मीठो थियो, मन खुशी भयो।
+  [pos_075] (spelling_variant | devanagari) true=positive pred=neutral :: मोवाइल को क्यामरा को फोटो क्वालिटी गजब रैछ।
+  [pos_077] (short_text | devanagari) true=positive pred=neutral :: दामी!
+  [pos_082] (short_text | devanagari) true=positive pred=neutral :: सुपर छ।
+  [pos_086] (code_mixed_roman | roman) true=positive pred=negative :: delivery time ma aayo ani quality pani ramro cha
+  [pos_090] (code_mixed_roman | roman) true=positive pred=neutral :: Bank ko mobile app use garna dherai sajilo cha.
+  [pos_091] (code_mixed_roman | roman) true=positive pred=negative :: Pokhara trip ekdam ramailo bhayo, views awesome thiyo.
+  [pos_092] (code_mixed_roman | mixed) true=positive pred=negative :: Customer service team ले मेरो issue छिट्टै solve गरिदिनुभयो।
+  [pos_095] (code_mixed_roman | roman) true=positive pred=negative :: Office ko environment positive cha, sabai helpful chan.
+  [pos_096] (code_mixed_roman | roman) true=positive pred=negative :: Movie ko story ra acting dubai top class thiyo!
+  [neg_001] (vocab_oov | devanagari) true=negative pred=positive :: आजको बस यात्रा एकदमै असहज र झन्झटिलो रह्यो।
+  [neg_002] (vocab_oov | devanagari) true=negative pred=positive :: रेस्टुरेन्टको खाना चिसो र अत्यन्तै नुनिलो थियो।
+  [neg_003] (vocab_oov | devanagari) true=negative pred=positive :: सरकारी कार्यालयमा सानो कामको लागि दिनभरि कुराइयो।
+  [neg_004] (vocab_oov | devanagari) true=negative pred=neutral :: इन्टरनेट पटक पटक काटिएर मेरो अनलाइन बैठक बिग्रियो।
+  [neg_005] (vocab_oov | devanagari) true=negative pred=positive :: महँगी यति बढ्यो कि साधारण मान्छेलाई बाँच्नै गाह्रो भयो।
+  [neg_011] (vocab_oov | devanagari) true=negative pred=neutral :: मोबाइल किनेको एक हप्तामै स्क्रिनमा धर्सा आयो।
+  [neg_015] (vocab_oov | devanagari) true=negative pred=neutral :: वर्षातमा ढल निकास नभएर सडकभरि पानी जम्यो।
+  [neg_017] (vocab_oov | devanagari) true=negative pred=neutral :: कलेजको प्रयोगशालामा आवश्यक उपकरणहरू सबै बिग्रिएका छन्।
+  [neg_019] (vocab_oov | devanagari) true=negative pred=positive :: सडकका खाल्डाखुल्डीले दिनहुँ दुर्घटना बढिरहेको छ।
+  [neg_023] (vocab_oov | devanagari) true=negative pred=positive :: आजको कार्यक्रम एकदमै अव्यवस्थित र समयको बर्बादी भयो।
+  [neg_024] (vocab_oov | devanagari) true=negative pred=positive :: फोहोर नउठेको हप्तौँ भयो, टोलभरि गन्ध फैलिएको छ।
+  [neg_026] (vocab_oov | devanagari) true=negative pred=positive :: नयाँ अपडेटपछि मेरो फोन असाध्यै तात्ने र ह्याङ हुने भयो।
+  [neg_027] (vocab_oov | devanagari) true=negative pred=positive :: तरकारीमा विषादी धेरै भएर खानै डर लाग्न थाल्यो।
+  [neg_028] (vocab_oov | devanagari) true=negative pred=positive :: शिक्षक समयमै कक्षामा नआउँदा पढाइ अलपत्र परेको छ।
+  [neg_030] (vocab_oov | devanagari) true=negative pred=positive :: हावाहुरीले बिजुलीको पोल ढाल्दा गाउँ अन्धकार भयो।
+  [neg_032] (vocab_oov | devanagari) true=negative pred=positive :: भ्रष्टाचार र ढिलासुस्तीले देशको विकास रोकिएको छ।
+  [neg_033] (negation | devanagari) true=negative pred=positive :: मेरो गुनासो दर्ता गरेको महिना दिन भयो, अझै सुनुवाइ भएन।
+  [neg_037] (vocab_oov | devanagari) true=negative pred=positive :: ट्याक्सी चालकले मिटरमा जान नमानी बढी भाडा माग्यो।
+  [neg_042] (vocab_oov | devanagari) true=negative pred=neutral :: किताबको भाषा भद्रगोल र बुझ्नै नसकिने खालको छ।
+  [neg_044] (vocab_oov | devanagari) true=negative pred=positive :: पानीको धारो सुकेपछि खानेपानीको हाहाकार भएको छ।
+  [neg_045] (vocab_oov | devanagari) true=negative pred=positive :: कार्यालयमा कामको बोझले मानसिक तनाव बढ्दै गएको छ।
+  [neg_047] (vocab_oov | devanagari) true=negative pred=positive :: फिल्मको कथा कमजोर र गीतहरू पटक्कै सुहाएनन्।
+  [neg_053] (negation | devanagari) true=negative pred=positive :: अस्पतालको व्यवस्थामा कुनै सुधार भएको छैन।
+  [neg_054] (negation | devanagari) true=negative pred=neutral :: नयाँ नियमले आम जनतालाई केही फाइदा पुगेन।
+  [neg_055] (negation | devanagari) true=negative pred=positive :: फिल्म खासै रमाइलो लागेन, निद्रा मात्र लाग्यो।
+  [neg_057] (negation | devanagari) true=negative pred=positive :: किनेको सामान विज्ञापनमा देखाएजस्तो टिकाउ रहेनछ।
+  [neg_058] (negation | devanagari) true=negative pred=positive :: बैंकको एप आजभोलि पहिले जस्तो सजिलो छैन।
+  [neg_059] (negation | devanagari) true=negative pred=positive :: आजको खेलमा हाम्रो टोलीले राम्रो प्रदर्शन गर्न सकेन।
+  [neg_063] (sarcasm_ambiguous | devanagari) true=negative pred=positive :: खाना मिठो छ तर वेटरको व्यवहार साह्रै घटिया थियो।
+  [neg_065] (sarcasm_ambiguous | devanagari) true=negative pred=positive :: धेरै धन्यवाद है, समयमै बिजुली काटिदिएकोमा।
+  [neg_066] (sarcasm_ambiguous | devanagari) true=negative pred=positive :: क्या गज्जबको इन्टरनेट, एउटा भिडियो पनि नचल्ने।
+  [neg_068] (sarcasm_ambiguous | devanagari) true=negative pred=positive :: भाषण त मीठा छन्, तर काम चाहिँ शून्य।
+  [neg_069] (sarcasm_ambiguous | devanagari) true=negative pred=positive :: डिजाइन हेर्दा आधुनिक छ, तर चलाउनै नमिल्ने गरी ढिलो छ।
+  [neg_070] (sarcasm_ambiguous | devanagari) true=negative pred=positive :: सुरुमा रमाइलो लागेको थियो तर अन्त्यमा पूरै निराश बनायो।
+  [neg_073] (spelling_variant | devanagari) true=negative pred=positive :: यो ऐप ले काम गर्दैन, बारम्बार क्र्यास हुन्छ।
+  [neg_080] (short_text | devanagari) true=negative pred=positive :: धेरै नराम्रो।
+  [neg_085] (code_mixed_roman | roman) true=negative pred=positive :: Yo service ekdam jhur cha, paisa matra khera gayo.
+  [neg_086] (code_mixed_roman | roman) true=negative pred=positive :: Internet dinbhari down thiyo, meeting sabai bigriyo.
+  [neg_087] (code_mixed_roman | roman) true=negative pred=neutral :: Online order gareko saman broken aayo, refund pani chaina.
+  [neg_089] (code_mixed_roman | mixed) true=negative pred=positive :: खाना एकदमै cold थियो र service पनि worst लाग्यो।
+  [neg_090] (code_mixed_roman | roman) true=negative pred=neutral :: Bank ATM bata paisa aayena tara balance deduct bhayo.
+  [neg_091] (code_mixed_roman | roman) true=negative pred=positive :: Movie ekdam boring thiyo, time waste matra.
+  [neg_092] (code_mixed_roman | mixed) true=negative pred=positive :: App को update पछि phone hang हुन थालेको छ।
+  [neg_093] (code_mixed_roman | roman) true=negative pred=positive :: Hotel room safa thiyena ani AC le kaam garena.
+  [neg_094] (code_mixed_roman | roman) true=negative pred=neutral :: Doctor vetna 4 ghanta kurnuparyo, management worst cha.
+  [neg_095] (code_mixed_roman | roman) true=negative pred=positive :: Office ma salary delay bhayera staff sabai frustrate chan.
+  [neg_096] (code_mixed_roman | roman) true=negative pred=positive :: Aaja ko match ma hamro team le dherai naramro khelyo.
+  [neu_007] (vocab_oov | devanagari) true=neutral pred=negative :: अस्पतालको ओपीडी सेवा शुक्रबार दिउँसो एक बजेसम्म चल्छ।
+  [neu_016] (vocab_oov | devanagari) true=neutral pred=negative :: रेस्टुरेन्टमा नेपाली र कन्टिनेन्टल दुवै खाना पाइन्छ।
+  [neu_022] (vocab_oov | devanagari) true=neutral pred=positive :: नयाँ पासपोर्ट बनाउन अनलाइन मिति बुक गर्नुपर्ने नियम छ।
+  [neu_023] (vocab_oov | devanagari) true=neutral pred=negative :: मैले हिजो राति समाचारमा उक्त सूचना पढेको थिएँ।
+  [neu_035] (vocab_oov | devanagari) true=neutral pred=negative :: उनीहरू अर्को महिना गाउँ जाने योजनामा छन्।
+  [neu_037] (vocab_oov | devanagari) true=neutral pred=positive :: डाक्टरले औषधि दिनमा दुई पटक खान सल्लाह दिनुभएको छ।
+  [neu_039] (vocab_oov | devanagari) true=neutral pred=positive :: रेलवे स्टेशन बाहिर ट्याक्सी र बस दुवैको सुविधा छ।
+  [neu_045] (vocab_oov | devanagari) true=neutral pred=negative :: कार्यालयमा हाजिरी गर्न डिजिटल कार्डको प्रयोग गरिन्छ।
+  [neu_048] (vocab_oov | devanagari) true=neutral pred=negative :: ग्राहकले सामान किनेको बिल सात दिनसम्म सुरक्षित राख्नुपर्छ।
+  [neu_051] (negation | devanagari) true=neutral pred=positive :: म आज बाहिर जान सक्दिनँ, घरमै काम छ।
+  [neu_055] (negation | devanagari) true=neutral pred=negative :: मेरो खातामा आज कुनै नयाँ कारोबार देखिएको छैन।
+  [neu_057] (negation | devanagari) true=neutral pred=negative :: शनिबारको दिन बैंकहरू खुल्ला हुँदैनन्।
+  [neu_058] (negation | devanagari) true=neutral pred=positive :: पुस्तकालयमा यो पुस्तकको नेपाली अनुवाद छैन।
+  [neu_062] (sarcasm_ambiguous | devanagari) true=neutral pred=positive :: कहिलेकाहीँ सेवा छिटो हुन्छ, कहिलेकाहीँ अलि समय लाग्छ।
+  [neu_064] (sarcasm_ambiguous | devanagari) true=neutral pred=positive :: मोबाइलको क्यामेरा ठिकठाक छ तर ब्याट्री औसत मात्र हो।
+  [neu_066] (sarcasm_ambiguous | devanagari) true=neutral pred=negative :: केही विषय रमाइला थिए, केही चाहिँ अलि जटिल लागे।
+  [neu_069] (sarcasm_ambiguous | devanagari) true=neutral pred=positive :: कामको गति न धेरै छिटो छ न एकदम ढिलो।
+  [neu_070] (sarcasm_ambiguous | devanagari) true=neutral pred=positive :: खेलमा दुवै टोलीले बराबर प्रदर्शन गरेर अङ्क बाँडे।
+  [neu_075] (spelling_variant | devanagari) true=neutral pred=positive :: मोवाइल को स्क्रिन साइज छ पोइन्ट पाँच इन्च को छ।
+  [neu_079] (short_text | devanagari) true=neutral pred=negative :: हुन सक्छ।
+  [neu_081] (negation | devanagari) true=neutral pred=negative :: थाहा छैन।
+  [neu_085] (code_mixed_roman | roman) true=neutral pred=negative :: Bholi bihana 10 baje meeting cha, sabai attend garnuhola.
+  [neu_088] (code_mixed_roman | roman) true=neutral pred=positive :: Aaja Kathmandu ma halka pani parne chance cha.
+  [neu_092] (code_mixed_roman | roman) true=neutral pred=positive :: Exam ko result next week aaune notice cha.
+  [neu_093] (code_mixed_roman | mixed) true=neutral pred=positive :: Doctor le दिनमा 2 time medicine khana भन्नुभयो।
+  [neu_094] (code_mixed_roman | roman) true=neutral pred=negative :: Movie ko runtime lagbhag 2 ghanta 15 minute cha.
