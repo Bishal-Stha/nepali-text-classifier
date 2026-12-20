@@ -37,7 +37,7 @@ A ready-to-run Hugging Face fine-tuning script (defaults tuned for RTX 2050 4 GB
 
 ## Status
 
-Error analysis and FastAPI demo are ready. Running pytest suite, CI workflow, and final README update next.
+All 13 pytest checks pass locally and CI is configured in `.github/workflows/ci.yml`. Finalizing README with measured metrics, confusion matrix, sample predictions, and limitations next.
 
 ## Planned Layout
 
