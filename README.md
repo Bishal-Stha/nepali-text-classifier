@@ -2,6 +2,18 @@
 
 A lightweight 3-class Nepali (Devanagari) sentiment classifier (`positive`, `negative`, `neutral`) with Unicode preprocessing, script detection, classical TF-IDF baselines, a second comparison model, OOF error analysis, and a FastAPI inference demo.
 
+## Live Demo
+
+- **Production API**: https://nepali-text-classifier.vercel.app
+- **Health Check**: https://nepali-text-classifier.vercel.app/health
+- **Interactive Docs**: https://nepali-text-classifier.vercel.app/docs
+
+```bash
+curl -X POST https://nepali-text-classifier.vercel.app/predict \
+  -H "Content-Type: application/json" \
+  -d '{"text": "आजको सेवा एकदमै राम्रो र छिटो छ।"}'
+```
+
 ## Dataset
 
 `data/nepali_sentiment.csv` is a **self-authored educational/prototype corpus** of **288 sentences** (96 `positive`, 96 `negative`, 96 `neutral`) across 17 everyday domains. It is not a scraped benchmark; provenance and limits are documented in `data/dataset_card.json`.
