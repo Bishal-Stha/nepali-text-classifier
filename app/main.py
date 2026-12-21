@@ -10,9 +10,10 @@ import joblib
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
+from src.baseline import build_word_char_logreg
 from src.clean import clean_text, has_meaningful_text, normalize_unicode, script_stats
-from src.data_utils import LABELS, PROJECT_ROOT
-from src.models import MODEL_PATH, train_and_save_best
+from src.data_utils import LABELS, PROJECT_ROOT, get_split_frames, load_dataset
+from src.models import MODEL_PATH
 
 app = FastAPI(
     title="Nepali Text Classifier API",
@@ -20,17 +21,45 @@ app = FastAPI(
     version="1.0.0",
 )
 
+TMP_MODEL_PATH = Path("/tmp/nepali_sentiment_best_model.joblib")
 _MODEL_BUNDLE: Optional[Dict[str, object]] = None
 
 
+def _train_in_memory() -> Dict[str, object]:
+    """Train the lightweight word+char TF-IDF logistic regression model in memory."""
+    df = load_dataset()
+    train_df, val_df, _ = get_split_frames(df)
+    pipeline = build_word_char_logreg()
+    pipeline.fit(
+        list(train_df["clean_text"]) + list(val_df["clean_text"]),
+        list(train_df["label"]) + list(val_df["label"]),
+    )
+    return {
+        "model_name": "word_char_logreg",
+        "pipeline": pipeline,
+        "labels": list(pipeline.classes_),
+    }
+
+
 def get_model_bundle(model_path: Path = MODEL_PATH) -> Dict[str, object]:
-    """Load the saved model bundle (or train locally if missing)."""
+    """Load the saved model bundle, falling back to /tmp or in-memory training."""
     global _MODEL_BUNDLE
     if _MODEL_BUNDLE is not None:
         return _MODEL_BUNDLE
-    if not model_path.exists():
-        train_and_save_best(output_path=model_path)
-    _MODEL_BUNDLE = joblib.load(model_path)
+    if model_path.exists():
+        _MODEL_BUNDLE = joblib.load(model_path)
+        return _MODEL_BUNDLE
+    if TMP_MODEL_PATH.exists():
+        _MODEL_BUNDLE = joblib.load(TMP_MODEL_PATH)
+        return _MODEL_BUNDLE
+
+    bundle = _train_in_memory()
+    try:
+        TMP_MODEL_PATH.parent.mkdir(parents=True, exist_ok=True)
+        joblib.dump(bundle, TMP_MODEL_PATH)
+    except OSError:
+        pass
+    _MODEL_BUNDLE = bundle
     return _MODEL_BUNDLE
 
 
