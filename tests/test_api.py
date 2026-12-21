@@ -7,6 +7,14 @@ from app.main import app
 client = TestClient(app)
 
 
+def test_root_serves_html_ui():
+    resp = client.get("/")
+    assert resp.status_code == 200
+    assert "text/html" in resp.headers["content-type"]
+    assert "Nepali Text Classifier" in resp.text
+    assert 'fetch("/predict"' in resp.text
+
+
 def test_health_endpoint():
     resp = client.get("/health")
     assert resp.status_code == 200
