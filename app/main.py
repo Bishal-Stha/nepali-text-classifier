@@ -77,6 +77,15 @@ class PredictResponse(BaseModel):
     warning: Optional[str] = None
 
 
+@app.get("/")
+def root() -> Dict[str, object]:
+    return {
+        "service": "Nepali Text Classifier API",
+        "status": "ok",
+        "endpoints": ["/health", "/predict", "/docs"],
+    }
+
+
 @app.get("/health")
 def health() -> Dict[str, object]:
     bundle = get_model_bundle()
